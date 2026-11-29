@@ -2,24 +2,24 @@
 class GrowtherC5 < Formula
   desc "Growther.si C5 — self-contained V8-bytecode agent runtime"
   homepage "https://growther.si"
-  version "2026.11.27-v365"
+  version "2026.11.29-v366"
 
   on_macos do
     depends_on macos: :ventura
     if Hardware::CPU.arm?
-      url "https://raw.githubusercontent.com/GrowtherSI/release/main/dist/c5/v2026.11.27-v365/growther-c5-macos-arm64-node24.tar.gz"
-      sha256 "cae2515a1f6e17ebb2413730566cd244a128b7ef11900f96612dae80a991ea2f"
+      url "https://raw.githubusercontent.com/GrowtherSI/release/main/dist/c5/v2026.11.29-v366/growther-c5-macos-arm64-node24.tar.gz"
+      sha256 "0019e4f1ae64654bf73f05bfde754f7879514f00bf754ce46aa0b89d887fbbe7"
     end
     if Hardware::CPU.intel?
-      url "https://raw.githubusercontent.com/GrowtherSI/release/main/dist/c5/v2026.11.27-v365/growther-c5-macos-x64-node24.tar.gz"
-      sha256 "35234a39c02fee121c3e101a26eeac0ea10e50d36dc15bed0cf240b5e605b829"
+      url "https://raw.githubusercontent.com/GrowtherSI/release/main/dist/c5/v2026.11.29-v366/growther-c5-macos-x64-node24.tar.gz"
+      sha256 "45e9335d50d099b3d11b0724a4a739b5135e7a1b28569c36b1d6a2f2400c6846"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://raw.githubusercontent.com/GrowtherSI/release/main/dist/c5/v2026.11.27-v365/growther-c5-linux-x64-node24.tar.gz"
-      sha256 "b7dd5f81d4b77db63539b5a45b4a64fb77f07639a9cfa56b93f59d89b4e4b79a"
+      url "https://raw.githubusercontent.com/GrowtherSI/release/main/dist/c5/v2026.11.29-v366/growther-c5-linux-x64-node24.tar.gz"
+      sha256 "95563ebe28bb98c9b5daccd0e5c0f47bfaab246ea534f607a26aef66cd6035bd"
     end
   end
 
